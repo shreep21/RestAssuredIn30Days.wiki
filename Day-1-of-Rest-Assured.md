@@ -1,4 +1,4 @@
-# Welcome to the RestAssuredIn30Days wiki!
+# Welcome to the RestAssuredIn15Days wiki!
 # Initial Project Set Up
 # Rest Assured
 1. Create a simple Maven Project in Eclipse
