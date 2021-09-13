@@ -26,7 +26,9 @@ Day 2:
 	 * baseURI: https://reqres.in/
 	 * basePath: /api/users
 	 */
+
 Method to create a Json Object
+
 `JSONObject object=new JSONObject(); //Json simple is used to create a new JSON object`
 `object.put("name", "Priya");  		//JsonObject acts like a map that accepts the inputs in Key Value pair`
 `object.put("job", "Senior Test Engineer");`
