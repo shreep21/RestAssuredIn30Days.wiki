@@ -9,12 +9,12 @@
 •	json-schema-validator
 •	commons-io
 3. Inside src/test/java create the first package ->test
-4. Create a new Java class to create a new get request method
-5. A simple Get request class
-6. Create a another Java class to create a new get request method
-7. A simple post request class
- 
-
+4. Create a package day1 inside test
+5. Inside the day1 package, Create a new Java class to create a new get request method
+6. A simple Get request class
+7. Create a another Java class to create a new get request method
+8. A simple post request class
+ Download the Day1 folder in the project to checkout what's there is each of the classes and try it from your end. 
 
 
 
