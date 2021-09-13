@@ -27,8 +27,10 @@ Day 2:
 
 **Method to create a Json Object for Json simple dependency**
 
-`JSONObject object=new JSONObject();    _ //Json simple is used to create a new JSON object_`
-`object.put("name", "Priya");  		_//JsonObject acts like a map that accepts the inputs in Key Value pair_`
+`JSONObject object=new JSONObject();`
+
+`object.put("name", "Priya");`
+
 `object.put("job", "Senior Test Engineer");`
 
 5. Download the [day2](https://github.com/shreep21/RestAssuredIn30Days/tree/main/day2) folder in the project to checkout what's there is each of the classes and try it from your end. 
