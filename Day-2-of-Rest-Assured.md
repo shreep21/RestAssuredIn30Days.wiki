@@ -9,7 +9,6 @@ Day 2:
 	 * Simple JsonInput for Post Request
 	 * "name":"Priya"
 	 * "job":"Senior Test Engineer"
-	 * 
 	 * baseURI: https://reqres.in/
 	 * basePath: /api/users
 	 */
@@ -27,10 +26,11 @@ Day 2:
 	 * basePath: /api/users
 	 */
 
-Method to create a Json Object
+**Method to create a Json Object for Json simple dependency**
 
 `JSONObject object=new JSONObject(); //Json simple is used to create a new JSON object`
 `object.put("name", "Priya");  		//JsonObject acts like a map that accepts the inputs in Key Value pair`
 `object.put("job", "Senior Test Engineer");`
+
 5. A post request with a body class
 6. Download the [day2](https://github.com/shreep21/RestAssuredIn30Days/tree/main/day2) folder in the project to checkout what's there is each of the classes and try it from your end. 
