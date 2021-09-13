@@ -6,4 +6,4 @@ Day 2:
 3. A simple post request class
 4. Create a another Java class to create a new post request method
 5. A post request with a body class
-6. Download the day2 folder in the project to checkout what's there is each of the classes and try it from your end. 
+6. Download the [day2](https://github.com/shreep21/RestAssuredIn30Days/tree/main/day2) folder in the project to checkout what's there is each of the classes and try it from your end. 
